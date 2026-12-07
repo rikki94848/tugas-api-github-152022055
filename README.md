@@ -33,6 +33,9 @@ REST API sederhana menggunakan Python (Flask) untuk mengelola data mahasiswa sec
 ### 1. Hasil API di Browser (`GET /mahasiswa`)
 ![Screenshot API Browser](screenshot_browser.png)
 
-### 2. Hasil `client.py` di Terminal
-![Screenshot Client Terminal](screenshot_terminal.png)
+### 2. Hasil Log Server `app.py` di Terminal
+![Screenshot Server Terminal](screenshot_terminal_app.py.png)
+
+### 3. Hasil `client.py` di Terminal
+![Screenshot Client Terminal](screenshot_terminal_client.py.png)
 
