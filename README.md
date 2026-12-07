@@ -37,5 +37,5 @@ REST API sederhana menggunakan Python (Flask) untuk mengelola data mahasiswa sec
 ![Screenshot Server Terminal](screenshot_terminal_app.py.png)
 
 ### 3. Hasil `client.py` di Terminal
-![Screenshot Client Terminal](screenshot_terminal_client.py.png)
+![Screenshot Client Terminal](screenshot_terminal_client.png)
 
